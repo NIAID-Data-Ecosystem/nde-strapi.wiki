@@ -1,1 +1,6 @@
-Strapi automatically provides an API to query your data. By default, accessing the API routes requires authentication. You can modify this by navigating to `Settings` > `Roles` > `Public`
+Strapi automatically provides an API to query your data but must be unlocked by navigating to `Settings` > `Roles` > `Public` (for public routes) and 
+`Settings` > `Roles` > `Authenticated` (for routes that require authentication).
+
+You will then see a list of all the permissions per `collectionType` and toggle the routes that you wish to enable.
+
+![Example of permissions list](https://github.com/NIAID-Data-Ecosystem/nde-strapi/assets/25373313/ba4328b9-87be-4500-aa17-a011dd10f74f)
