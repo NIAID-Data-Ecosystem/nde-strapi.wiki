@@ -1,0 +1,1 @@
+Strapi automatically provides an API to query your data. By default, accessing the API routes requires authentication. You can modify this by navigating to `Settings` > `Roles` > `Public`
