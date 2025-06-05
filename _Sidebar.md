@@ -3,5 +3,7 @@
 - [User Roles & Permissions](User-Roles-&-Permissions)
 - [Content Types (Schema)](Content-Types-(Schema))
 - [Routes](routes)
+- [Workflow: Creating content](Workflow:-Creating-content)
+- [Workflow: Creating Content Types (Schema)](Workflow:-Creating-Content-Types-(Schema))
 - [Server Configuration](Server-Configuration)
 
