@@ -36,7 +36,7 @@ Note that once something is published, you can return it to draft mode, if desir
 
 For most content types managed in Strapi, updates made through the CMS are reflected automatically in the portal **without requiring code changes** or manual deployment.
 
-🛠️ If a rebuild is necessary (e.g., after adding a new dynamic route), consult the [Deployment Process](/to do) for detailed steps.
+🛠️ If a rebuild is necessary (e.g., after adding a new dynamic route), consult the [Deployment Process](Deployment-process) for detailed steps.
 
 ## 📖 Relevant Strapi documentation
 - [Users & Permissions](https://docs.strapi.io/cms/features/users-permissions)
