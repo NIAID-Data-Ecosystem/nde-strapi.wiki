@@ -3,6 +3,7 @@ This section outlines the content types and their relationships used in the NIAI
 
 
 ## Collection Types
+Collection types are content-types managing several entries. For each available collection type, multiple entries can be created.
 
 ### Category
 
@@ -119,6 +120,7 @@ This section outlines the content types and their relationships used in the NIAI
 
 
 ## Single Types
+Single types are content-types with only one entry.
 
 ### About page
 
@@ -237,3 +239,4 @@ This section outlines the content types and their relationships used in the NIAI
 - [Creating content-types](https://docs.strapi.io/cms/features/content-type-builder#creating-content-types)
 - [Configuring fields for content-types](https://docs.strapi.io/cms/features/content-type-builder#configuring-fields-content-type)
 - [Editing content-types](https://docs.strapi.io/cms/features/content-type-builder#editing-content-types)
+- [Collection vs Single Types](https://docs.strapi.io/cms/features/content-manager#overview)
