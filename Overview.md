@@ -1,4 +1,3 @@
-# Strapi Content Management Overview
 The **NIAID Data Ecosystem** contains content that for simplicity and consistency, is managed by the authors/editors using the management system (CMS), [Strapi](https://docs.strapi.io/). This documentation outlines how Strapi is used within the NIAID Data Ecosystem to manage content across the platform.
 
 
