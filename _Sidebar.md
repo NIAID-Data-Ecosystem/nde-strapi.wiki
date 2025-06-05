@@ -1,3 +1,4 @@
 - [Overview](Overview)
-- [Server Configuration](Server-Configuration)
+- [User Roles & Permissions](Server-Configuration)
+- [Server Configuration](User-Roles-&-Permissions)
 
