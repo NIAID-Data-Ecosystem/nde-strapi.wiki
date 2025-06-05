@@ -38,5 +38,5 @@ For most content types managed in Strapi, updates made through the CMS are refle
 
 🛠️ If a rebuild is necessary (e.g., after adding a new dynamic route), consult the [Deployment Process](/to do) for detailed steps.
 
-## Relevant Strapi documentation
+## 📖 Relevant Strapi documentation
 - [Users & Permissions](https://docs.strapi.io/cms/features/users-permissions)
