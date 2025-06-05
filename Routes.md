@@ -10,6 +10,7 @@ The following table lists the URLs for accessing the Strapi Admin Panel and the 
 
 
 The staging and production environments share a strapi application and database.
+[Additional configuration information for the NIAID Data Ecosystem can be found here](https://github.com/NIAID-Data-Ecosystem/nde-portal/wiki/Configuring-your-environment).
 
 ## API Routes
 
