@@ -7,5 +7,5 @@
 - [Workflow: Creating Content Types (Schema)](Workflow%3A-Creating-Content-Types-%28Schema%29)
 - [Deployment Process](Deployment-process)
 - [Server Configuration](Server-Configuration)
-- [Troubleshooting](Troubleshooting)
+- [Troubleshooting and Maintenance](Troubleshooting-and-Maintenance)
 
