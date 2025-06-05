@@ -1,4 +1,4 @@
-- [Overview](Overview)
+- [Overview](Home)
 - [Getting Started](Getting-Started)
 - [User Roles & Permissions](User-Roles-&-Permissions)
 - [Content Types (Schema)](Content-Types-(Schema))
