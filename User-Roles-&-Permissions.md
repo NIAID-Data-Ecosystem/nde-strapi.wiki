@@ -9,5 +9,5 @@ Roles can be managed in Settings > Roles and Permissions.
 ## Requesting an account
 To add/update the content, you will need to request an account from the NIAID Data Ecosystem team. Once approved you can access your admin account here.
 
-## Relevant Strapi documentation
+## 📖 Relevant Strapi documentation
 - [Users & Permissions](https://docs.strapi.io/cms/features/users-permissions)
