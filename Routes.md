@@ -19,4 +19,8 @@ For a full list of api routes, see [content-types](/NIAID-Data-Ecosystem/nde-str
 Strapi automatically provides an API to query your data but must be enabled by navigating to Settings > Roles > Public (for public routes) and Settings > Roles > Authenticated (for routes that require authentication).that you wish to enable.
 
 ![Example of permissions list](https://github.com/NIAID-Data-Ecosystem/nde-strapi/assets/25373313/ba4328b9-87be-4500-aa17-a011dd10f74f)
-[REST API reference](https://docs.strapi.io/cms/api/rest)
+
+---
+
+## Relevant Strapi Documentation
+- [REST API reference](https://docs.strapi.io/cms/api/rest)
