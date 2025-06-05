@@ -235,7 +235,7 @@ Single types are content-types with only one entry.
 
 
 
-## Relevant Strapi documentation
+## 📖 Relevant Strapi documentation
 - [Creating content-types](https://docs.strapi.io/cms/features/content-type-builder#creating-content-types)
 - [Configuring fields for content-types](https://docs.strapi.io/cms/features/content-type-builder#configuring-fields-content-type)
 - [Editing content-types](https://docs.strapi.io/cms/features/content-type-builder#editing-content-types)
