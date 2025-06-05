@@ -13,7 +13,7 @@ The staging and production environments share a strapi application and database.
 
 ## API Routes
 
-For a full list of api routes, see [content-types](/NIAID-Data-Ecosystem/nde-strapi/wiki/Content-Types-(Schema)).
+For a full list of api routes, see [content-types](Content-Types-(Schema)).
 
 ### Permissions
 Strapi automatically provides an API to query your data but must be enabled by navigating to Settings > Roles > Public (for public routes) and Settings > Roles > Authenticated (for routes that require authentication).that you wish to enable.
@@ -22,5 +22,5 @@ Strapi automatically provides an API to query your data but must be enabled by n
 
 ---
 
-## Relevant Strapi Documentation
+## 📖 Relevant Strapi Documentation
 - [REST API reference](https://docs.strapi.io/cms/api/rest)
