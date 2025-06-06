@@ -18,8 +18,8 @@ For most content types managed in Strapi, updates made through the CMS are refle
 
 ---
 
-### 🔄 When a Rebuild is Required
-If your content update involves the creation of a **new route** - such as adding a new dynamic page (ex: documentation page `docs/new-route`) - you will need to **trigger a portal rebuild** to generate the new route.
+### 🔄 When a Portal Rebuild is Required
+If your content update involves the creation of a **new route** in the NIAID Data Ecosystem Portal - such as adding a new dynamic page (ex: documentation page `docs/new-route`) - you will need to **trigger a portal rebuild** to generate the new route.
 
 #### Example
 
@@ -30,7 +30,7 @@ If you add a documentation page titled **"Help"** with the slug `/docs/help`, yo
 Additional information about [dynamic routing in Next.js can be found here](https://github.com/NIAID-Data-Ecosystem/nde-portal/wiki/Strapi-Content#dynamic-routes).
 
 ### Steps to re-build:
-1. Navigate to the [actions](https://github.com/NIAID-Data-Ecosystem/nde-portal/actions) tab. Find the last deployment on the desired branch.
+1. Navigate to the NIAID Data Ecosystem Portal [Github Actions](https://github.com/NIAID-Data-Ecosystem/nde-portal/actions) tab. Find the last deployment on the desired branch.
 ![image](https://github.com/NIAID-Data-Ecosystem/nde-portal/assets/25373313/b19d0883-2493-4024-98e6-34d72e83cb08)
 
 2. Click on re-run all jobs.
