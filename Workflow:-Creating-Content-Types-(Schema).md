@@ -36,6 +36,17 @@ There are two main ways to update content schema:
 - Commit changes.
 
 
+### Make the content-type API route publicly available
+- Make sure your local development server is running:
+ ```bash
+  yarn develop
+  # or
+  npm run develop
+  ```
+- Open your browser and navigate to `http://localhost:1337/admin`.
+- Go to Setting > User & Permissions Plugin > Roles from the left sidebar.
+- Toggle the needed permissions and save to apply changes.
+
 
 ---
 
