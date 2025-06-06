@@ -4,7 +4,7 @@ The Strapi instance is deployed automatically to AWS using GitHub Actions.
 ## 🌱 Branch Overview
 
 - `dev`
-  Used for internal development and testing. Changes here are reflected in the development environment. The development instance is intended primarily for testing, it has a separate/isolated server and database.
+  Used for internal development and testing. Changes here are reflected in the development environment. The development instance is intended primarily for testing major updates (such as version upgrades), it has a separate/isolated server and database.
 
 - `main`
   Represents the production-ready version. The staging and production environments share a strapi application and database. Pushing to this branch triggers a deployment to the straging **and** production environments.
