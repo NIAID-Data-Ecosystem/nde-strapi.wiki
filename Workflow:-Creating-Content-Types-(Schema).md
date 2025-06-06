@@ -52,4 +52,4 @@ There are two main ways to update content schema:
 
 ## Relevant Strapi Documentation
 - [Content-Type Builder](https://docs.strapi.io/cms/features/content-type-builder)
-- [About Content-Type Builder Fields] https://docs.strapi.io/cms/features/content-type-builder#configuring-fields-content-type
+- [About Content-Type Builder Fields](https://docs.strapi.io/cms/features/content-type-builder#configuring-fields-content-type)
