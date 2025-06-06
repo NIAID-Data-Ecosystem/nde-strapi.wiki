@@ -43,9 +43,9 @@ Collection types are content-types managing several entries. For each available 
 | Field         | Type                   | Required  | Description                                                                      |
 |---------------|------------------------|-----------|----------------------------------------------------------------------------------|
 | `name`        | `string`               | ✅        | Title of the documentation page.                                               |
+| `slug`        | `UID`                  | ✅        | Auto-generated URL path where the documentation page is accessible.            |
 | `subtitle`    | `string`               | ❌        | Secondary heading or summary shown below the title.                            |
 | `description` | `rich text`            | ❌        | Main content body, supporting Markdown formatting.                             |
-| `slug`        | `UID`                  | ❌        | Auto-generated URL path where the documentation page is accessible.            |
 | `category`    | Relation to `Category` | ❌        | One or more categories the page is associated with.                            |
 | `order`       | `number`               | ❌        | Determines the position of this page relative to others in category listings.  |
 
@@ -114,7 +114,7 @@ Collection types are content-types managing several entries. For each available 
 |----------------------|------------------------|-----------|--------------------------------------------------------------------------------------------|
 | `heading`            | `string`               | ✅        | Short title displayed in the notice banner.                                              |
 | `description`        | `rich text`            | ✅        | Full message content. Supports Markdown formatting.                                      |
-| `status`             | `enum`                 | ✅        | Defines the type of notice (e.g., info, error, warning, success). Defaults to `warning`. |
+| `state`              | `enum`                 | ✅        | Defines the type of notice (e.g., info, error, warning, success). Defaults to `warning`. |
 | `isActive`           | `boolean`              | ✅        |  Toggle to show or hide the notice on the portal. Defaults to `true`.                    |
 | `affectedRepository` | `string`               | ❌        | Optional name of the repository affected by the issue.                                   |
 
