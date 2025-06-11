@@ -268,7 +268,7 @@ Purpose: A reusable component with properties often used in tandem with link URL
 | `url`         | `UID`                                         | ✅       | Link URL.                                      |
 | `isExternal`  | `boolean`                                     | ✅       | Whether the link points to an external page.   |
 | `image`       | `media`                                       | ❌       | Accompanying image or logo.                    |
-| `categories`  | Component (repeatable) - `Link-category`      | ❌       | Link Category group associated with this URL.  |
+| `categories`  | Component (repeatable) - `Link-category`      | ❌       | [Link Category](#link-category) group associated with this URL.  |
 
 ---
 
