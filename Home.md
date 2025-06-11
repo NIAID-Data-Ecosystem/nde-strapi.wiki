@@ -10,15 +10,17 @@ The **NIAID Data Ecosystem** contains content that for simplicity and consistenc
                |                                            |
 +----------------------------+               +----------------------------+
 |  NDE API                   |               |  Strapi CMS                |
-|  Aggregates metadata from  |               |  Created + managed by      |
+|  Aggregates metadata from  |               |  - Created + managed by    |
 |  selected sources.         |               |  content editors.          |
+|                            |               |  - Accessed via API in     |
+|                            |               |  the portal.               |
 |  ex: Datasets,             |               |  ex: Updates, About,       |
 |  Computational tools       |               |  Knowledge center docs     |
 +----------------------------+               +----------------------------+
                |                                            |
                |                                            |
 +----------------------------+               +----------------------------+
-|  External Data Sources     |               |  External Data Sources     |
+|  External Data Sources     |               | Content Editors/Authors    |
 | - Dataverse                |               | via Admin UI               |
 | - Zenodo                   |               +----------------------------+
 | - Other APIs               |
