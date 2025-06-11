@@ -91,10 +91,9 @@ Collection types are content-types managing several entries. For each available 
 |--------------------|------------------------|-----------|---------------------------------------------------------------------------------------|
 | `name`             | `string`               | ✅        | Name of the category to group links by.                                              |
 | `url`              | `string`               | ❌        | Optional URL for the category.                                                       |
-| `description`      | `string`                  | ❌        | Optional description of the category.                                                |
+| `description`      | `string`               | ❌        | Optional description of the category.                                                |
 
 
----
 ---
 
 ### News
@@ -196,7 +195,7 @@ Single types are content-types with only one entry.
 
 | Field         | Type                   | Required | Description                                                     |
 |---------------|------------------------|----------|-----------------------------------------------------------------|
-| `title`       | `text`                 | ✅       | Main title of the page.                                       |
+| `title`       | `string`                 | ✅       | Main title of the page.                                       |
 | `description` | `rich text`            | ❌       | Primary body content. Supports Markdown formatting.           |
 | `overview`    | Component (repeatable) | ❌       | Introductory or summary section cards.                        |
 | `tabs`        | Component              | ❌       | Contains grouped content organized under tabs.                |
@@ -208,7 +207,7 @@ Single types are content-types with only one entry.
 
 | Field         | Type              | Required | Description                                      |
 |---------------|-------------------|----------|--------------------------------------------------|
-| `title`       | `text`            | ✅       | Title of the section.                           |
+| `title`       | `string`          | ✅       | Title of the section.                           |
 | `slug`        | `UID`             | ✅       | Auto-generated URL path used for anchor links.  |
 | `description` | `rich text`       | ❌       | Main description content.                       |
 | `image`       | `media`           | ❌       | Optional image representing the section.        |
@@ -219,7 +218,7 @@ Single types are content-types with only one entry.
 
 | Field         | Type                   | Required | Description                                         |
 |---------------|------------------------|----------|-----------------------------------------------------|
-| `title`       | `text`                 | ✅       | Tab group title.                                   |
+| `title`       | `string`               | ✅       | Tab group title.                                   |
 | `slug`        | `UID`                  | ✅       | Auto-generated URL path used for anchor links.     |
 | `description` | `rich text`            | ❌       | Optional text describing the group of tabs.        |
 | `panels`      | Component (repeatable) | ❌       | Panels within the tab group.                       |
@@ -230,7 +229,7 @@ Single types are content-types with only one entry.
 
 | Field         | Type                   | Required | Description                                  |
 |---------------|------------------------|----------|----------------------------------------------|
-| `title`       | `text`                 | ✅       | Panel title shown in the UI.              |
+| `title`       | `string`               | ✅       | Panel title shown in the UI.              |
 | `cards`       | Component (repeatable) | ❌       | List of card items inside the panel.      |
 
 ---
@@ -239,7 +238,7 @@ Single types are content-types with only one entry.
 
 | Field            | Type        | Required | Description                                              |
 |------------------|-------------|----------|----------------------------------------------------------|
-| `title`          | `text`      | ✅       | Card title.                                            |
+| `title`          | `string`    | ✅       | Card title.                                            |
 | `content`        | `rich text` | ✅       | Rich text or Markdown content.                         |
 | `additionalInfo` | `rich text` | ❌       | Optional supplementary text.                           |
 | `icon`           | `media`     | ❌       | Icon representing the card’s topic.                    |
@@ -250,11 +249,28 @@ Single types are content-types with only one entry.
 
 | Field         | Type        | Required | Description                                     |
 |---------------|-------------|----------|-------------------------------------------------|
-| `title`       | `text`      | ✅       | Section title.                                 |
+| `title`       | `string`      | ✅       | Section title.                                 |
 | `slug`        | `UID`       | ❌       | Auto-generated URL path used for anchor links. |
 | `description` | `rich text` | ❌       | Main content block. Supports Markdown.         |
 
+---
 
+### Shared Components
+
+---
+
+#### Component: `Link Item`
+Purpose: A reusable component with properties often used in tandem with link URLs.
+
+| Field         | Type                                          | Required | Description                                     |
+|---------------|-----------------------------------------------|----------|-------------------------------------------------|
+| `label`       | `string`                                      | ✅       | Label or name associated with the link.        |
+| `url`         | `UID`                                         | ✅       | Link URL.                                      |
+| `isExternal`  | `boolean`                                     | ✅       | Whether the link points to an external page.   |
+| `image`       | `media`                                       | ❌       | Accompanying image or logo.                    |
+| `categories`  | Component (repeatable) - `Link-category`      | ❌       | Link Category group associated with this URL.  |
+
+---
 
 ## 📖 Relevant Strapi documentation
 - [Creating content-types](https://docs.strapi.io/cms/features/content-type-builder#creating-content-types)
