@@ -262,13 +262,13 @@ Single types are content-types with only one entry.
 #### Component: `Link Item`
 Purpose: A reusable component with properties often used in tandem with link URLs.
 
-| Field         | Type                                          | Required | Description                                     |
-|---------------|-----------------------------------------------|----------|-------------------------------------------------|
-| `label`       | `string`                                      | ✅       | Label or name associated with the link.        |
-| `url`         | `UID`                                         | ✅       | Link URL.                                      |
-| `isExternal`  | `boolean`                                     | ✅       | Whether the link points to an external page.   |
-| `image`       | `media`                                       | ❌       | Accompanying image or logo.                    |
-| `categories`  | Component (repeatable) - `Link-category`      | ❌       | [Link Category](#link-category) group associated with this URL.  |
+| Field         | Type                                          | Required | Description                                                       |
+|---------------|-----------------------------------------------|----------|-------------------------------------------------------------------|
+| `label`       | `string`                                      | ✅       | Label or name associated with the link.                          |
+| `url`         | `UID`                                         | ✅       | Link URL.                                                        |
+| `isExternal`  | `boolean`                                     | ✅       | Whether the link points to an external page.                     |
+| `image`       | `media`                                       | ❌       | Accompanying image or logo.                                      |
+| `categories`  | Component (repeatable) - `Link-category`      | ❌       | Associated [Link Category](#link-category) group with this URL.  |
 
 ---
 
