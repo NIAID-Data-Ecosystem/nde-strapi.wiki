@@ -10,7 +10,7 @@ To create content, navigate to the **content manager** in the [Strapi Dashboard]
 ### Workflow Steps
 
 1. **Create** a new content item or select an existing one.
-2. **Save as draft** to preserve progress without publishing.
+2. **Save as draft** to preserve progress without publishing (see [Publication States](#publication-states)).
 3. **Publish** when the content is ready to appear live on the portal.
 
 ## Publication states
