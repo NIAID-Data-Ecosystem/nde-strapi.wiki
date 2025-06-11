@@ -28,15 +28,17 @@ Strapi supports two publication states for all content entries:
   These environments fetch **both draft and published** content from the Strapi API. This allows content editors to preview and test how updates will appear before going live.
 
 - **Production**:
-  Only **published content** is displayed to end users.When the content is ready to be migrated to production, simply update the publication state from draft to publish.
+  Only **published content** is displayed to end users. When the content is ready to be migrated to production, simply update the publication state from draft to publish.
 
 Note that once something is published, you can return it to draft mode, if desired. This would be useful in the case that a user wants to retract an item from being displayed in production.
 
 ## Deploying content to the portal
 
-For most content types managed in Strapi, updates made through the CMS are reflected automatically in the portal **without requiring code changes** or manual deployment.
+For most content types managed in Strapi, updates made through the CMS are reflected automatically in the portal **without requiring code changes** or manual deployment in the [NIAID Data Ecosystem Portal repository](https://github.com/NIAID-Data-Ecosystem/nde-portal).
 
 🛠️ If a rebuild is necessary (e.g., after adding a new dynamic route), consult the [Deployment Process](Deployment-process) for detailed steps.
 
 ## 📖 Relevant Strapi documentation
 - [Users & Permissions](https://docs.strapi.io/cms/features/users-permissions)
+- [Draft & Publsh](https://docs.strapi.io/cms/features/draft-and-publish)
+- [API: Status](https://docs.strapi.io/cms/api/rest/status)
