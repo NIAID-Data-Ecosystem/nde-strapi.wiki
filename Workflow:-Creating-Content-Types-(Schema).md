@@ -14,7 +14,7 @@ Create or update content types when:
 
 ## How to Create or Modify Content Types
 
-We encourage developers to use the **Strapi Admin UI** to create and manage content types for most use cases. It provides a visual interface and ensures consistent structure and validation.
+Developers are encouraged to use the **Strapi Admin UI** to create and manage content types for most use cases. It provides a visual interface and ensures consistent structure and validation.
 There are two main ways to update content schema:
 
 ### 1. Via the Strapi Admin UI
