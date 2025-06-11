@@ -12,7 +12,37 @@ The Strapi instance is deployed automatically to AWS using GitHub Actions.
 [Additional information about the different environment routes can be found here](routes).
 
 ## Deploying content to the Strapi instance
- [TO DO]
+
+- **Adding or editing content entries** (e.g., updating a description, adding a new item) **does not trigger a rebuild**.
+- These changes can be made at any time via the Strapi admin and will appear immediately with **no downtime**. (See [Deploying Content to the Portal](#deploying-content-to-the-portal))
+
+---
+## Deploying content to the Strapi instance
+
+- **Modifying content types** (e.g., adding a field, renaming a model property) **does trigger a rebuild** of the backend.
+- This causes **temporary downtime** (typically a few minutes) as the server rebuilds and redeploys.
+
+---
+
+## Deployment Process
+
+### Development Environment
+- Push your changes to the `dev` branch.
+- This automatically triggers a GitHub Action that updates the `dev` Strapi instance.
+
+### Staging & Production Environments
+- Push your changes to the `main` branch.
+- This triggers the GitHub Action to rebuild and deploy to both `staging` and `production`.
+
+---
+
+## ⚠️ Important Considerations
+
+- **Downtime Risk**: Since schema changes require a rebuild, expect temporary downtime during deployment.
+- **Use Backup DB (Optional)**: If uninterrupted access is needed during deployment, consider pointing the staging/production instances to a backup database during the transition.
+- **Coordinate with Server Team**: For production updates, check in with the server team to ensure safe rollout and visibility.
+
+---
 
 ## Deploying content to the portal
 
