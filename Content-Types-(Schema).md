@@ -76,6 +76,27 @@ Collection types are content-types managing several entries. For each available 
 
 ---
 
+### Link Category
+
+**Purpose**: A category of links that allows grouping of similar links.
+
+#### API Routes
+ ```
+ GET /api/link-categories?populate=*
+ ```
+
+#### Fields
+
+| Field              | Type                   | Required  | Description                                                                           |
+|--------------------|------------------------|-----------|---------------------------------------------------------------------------------------|
+| `name`             | `string`               | ✅        | Name of the category to group links by.                                              |
+| `url`              | `string`               | ❌        | Optional URL for the category.                                                       |
+| `description`      | `string`                  | ❌        | Optional description of the category.                                                |
+
+
+---
+---
+
 ### News
 
 **Purpose**: Updates about features and releases related to the NIAID Data Ecosystem.
