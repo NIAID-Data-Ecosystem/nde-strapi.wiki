@@ -10,21 +10,21 @@ The **NIAID Data Ecosystem** contains content that for simplicity and consistenc
                |                                            |
 +----------------------------+               +----------------------------+
 |  NDE API                   |               |  Strapi CMS                |
-|  Aggregates metadata from  |               |  - Created + managed by    |
-|  selected sources.         |               |  content editors.          |
-|                            |               |  - Accessed via API in     |
-|                            |               |  the portal.               |
+|  Aggregates metadata from  |               |  - Content accessed via    |
+|  selected sources.         |               |   API in the portal.       |
+|                            |               |  - Created via admin UI    |
+|                            |               |                            |
 |  ex: Datasets,             |               |  ex: Updates, About,       |
 |  Computational tools       |               |  Knowledge center docs     |
 +----------------------------+               +----------------------------+
                |                                            |
                |                                            |
 +----------------------------+               +----------------------------+
-|  External Data Sources     |               | Content Editors/Authors    |
-| - Dataverse                |               | via Admin UI               |
-| - Zenodo                   |               +----------------------------+
-| - Other APIs               |
-+----------------------------+
+|  External Data Sources     |               | Content created + managed  |
+| - Dataverse                |               | by Editors/Authors         |
+| - Zenodo                   |               | via Admin UI.              |
+| - Other APIs               |               |                            |
++----------------------------+               +----------------------------+
 ```
 
 
