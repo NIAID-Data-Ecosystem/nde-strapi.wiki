@@ -45,7 +45,7 @@ There are two main ways to update content schema:
   ```
 - Open your browser and navigate to `http://localhost:1337/admin`.
 - Go to Setting > User & Permissions Plugin > Roles from the left sidebar.
-- Toggle the needed permissions and save to apply changes.
+- Toggle the desired permissions and save to apply changes.
 
 
 ---
