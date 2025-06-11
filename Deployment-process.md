@@ -11,6 +11,9 @@ The Strapi instance is deployed automatically to AWS using GitHub Actions.
 
 [Additional information about the different environment routes can be found here](routes).
 
+## Deploying content to the Strapi instance
+ [TO DO]
+
 ## Deploying content to the portal
 
 For most content types managed in Strapi, updates made through the CMS are reflected automatically in the portal **without requiring code changes** or manual deployment.
