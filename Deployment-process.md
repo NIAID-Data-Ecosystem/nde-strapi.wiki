@@ -9,7 +9,7 @@ The Strapi instance is deployed automatically to AWS using GitHub Actions.
 - `main`
   Represents the production-ready version. The staging and production environments share a strapi application and database. Pushing to this branch triggers a deployment to the staging **and** production environments.
 
-[Additional information about the different environment routes can be found here](routes).
+
 
 ## Deploying content updated within the Strapi CMS
 
