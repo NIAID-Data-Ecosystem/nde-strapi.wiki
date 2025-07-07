@@ -76,6 +76,30 @@ Collection types are content-types managing several entries. For each available 
 
 ---
 
+### Features
+
+**Purpose**: Information about features related to the NIAID Data Ecosystem.
+
+#### API Routes
+ ```
+ GET /api/features?populate=*
+ ```
+
+#### Fields
+
+| Field              | Type                   | Required  | Description                                                                           |
+|--------------------|------------------------|-----------|---------------------------------------------------------------------------------------|
+| `title`            | `string`               | ✅        | Title of the feature.                                                               |
+| `subtitle`         | `string`               | ✅        | Secondary heading or summary shown below the title.                                 |
+| `abstract`         | `string`               | ✅        | Short content to display as a preview in cards.                                     |
+| `slug`             | `UID`                  | ✅        | Auto-generated URL path where the feature long content is accessible.               |
+| `content`          | `rich text`            | ✅        | Main content body, supporting Markdown formatting.                                  |
+| `thumbnail`        | `media`                | ✅        | Uploads and links to one media asset (e.g., JPG, PNG, SVG) to be used as thumbnail. |
+| `banner`           | `media`                | ❌        | Image to display on feature page (optional)                                         |
+| `categories`       | Relation to `Category` | ❌        | One or more categories the event is associated with.                                |
+
+---
+
 ### Link Category
 
 **Purpose**: A category of links that allows grouping of similar links.
