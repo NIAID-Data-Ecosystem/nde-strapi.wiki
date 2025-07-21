@@ -25,6 +25,22 @@ Collection types are content-types managing several entries. For each available 
 | `news`      | Relation to `News`      | ❌        | News items assigned to this category.                       |
 | `order`     | `number`                | ❌        | Used to determine display order of categories in lists.     |
 
+---
+
+### Disease
+Purpose: Provides information about health conditions.
+
+| Field           | Type                                 | Required  | Description                                                                    |
+|-----------------|--------------------------------------|-----------|--------------------------------------------------------------------------------|
+| `title`         | `string`                             | ✅ | Title of the disease page.                                                           |
+| `topic`         | `string`                             | ✅ | Topic name used to populate the page.                                                |
+| `slug`          | `UID`                                | ✅ | Auto-generated URL path where the feature long content is accessible.                |
+| `query`         | `JSON`                               | ✅ | NIAID Data Ecosystem compatible query to retrieve relevant data to populate the page.|
+| `image`         | `media`                              | ✅ | Accompanying image or logo used in card and page views.                              |
+| `subtitle`      | `string`                             | ❌ | Secondary heading or summary shown below the title.                                  |
+| `description`   | `rich text`                          | ❌ | Main content body, supporting Markdown formatting. Also used in card view.           |
+| `contacts`      | Component (repeatable) - `Link Item` | ❌ | List of relevant emails or contact information.                                      |
+| `externalLinks` | Component (repeatable) - `Link Item` | ❌ | List of relevant webpages.                                                           |
 
 
 ---
@@ -223,7 +239,11 @@ Single types are content-types with only one entry.
 | `description` | `rich text`            | ❌       | Primary body content. Supports Markdown formatting.           |
 | `overview`    | Component (repeatable) | ❌       | Introductory or summary section cards.                        |
 | `tabs`        | Component              | ❌       | Contains grouped content organized under tabs.                |
-| `textBlocks`  | Component (repeatable) | ❌       | Additional modular text sections that may be reused elsewhere.|
+| `textBlocks`  | Component (repeatable) 
+
+
+
+| ❌       | Additional modular text sections that may be reused elsewhere.|
 
 ---
 
