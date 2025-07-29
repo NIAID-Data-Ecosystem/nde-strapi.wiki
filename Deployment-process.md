@@ -37,6 +37,7 @@ The Strapi instance is deployed automatically to AWS using GitHub Actions.
 
 - **Downtime Risk**: Since schema changes require a rebuild, expect temporary downtime of the **admin interface** during deployment. There will be **no downtime** for the API.
 - **Coordinate with Server Team**: If there is any confusion about production updates, please check in with the server team to ensure safe rollout and visibility.
+- **API routes and permissions** : When adding new API routes or users, you will need to apply the necessary permissions in the admin panel for them to be publicly available. [See information about API Routes](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/routes#api-routes). 
 
 ---
 
