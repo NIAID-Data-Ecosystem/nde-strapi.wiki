@@ -7,7 +7,7 @@ The Strapi instance is deployed automatically to AWS using GitHub Actions.
   Used for internal development and testing. Changes here are reflected in the development environment. The development instance is intended primarily for testing major updates (such as version upgrades), it has a separate/isolated server and database.
 
 - `main`
-  Represents the production-ready version. The staging and production environments share a strapi application and database. Pushing to this branch triggers a deployment to the staging **and** production environments.
+  Represents the production-ready version. The staging and production environments share a Strapi application and database. Pushing to this branch triggers a deployment to the staging **and** production environments.
 
 
 
@@ -20,7 +20,8 @@ The Strapi instance is deployed automatically to AWS using GitHub Actions.
 ## Deployment Process
 
 - **Modifying content types** (e.g., adding a field, renaming a model property) **does trigger a rebuild** of the backend.
-- This causes **temporary downtime** (typically a few minutes) as the server rebuilds and redeploys.
+- This causes **temporary downtime** (typically a few minutes) of the admin interface as the server rebuilds and redeploys.
+**Note that the API will continue to work without interruption.**
 
 ### Development Environment
 - Push your changes to the `dev` branch.
@@ -34,9 +35,8 @@ The Strapi instance is deployed automatically to AWS using GitHub Actions.
 
 ## ⚠️ Important Considerations
 
-- **Downtime Risk**: Since schema changes require a rebuild, expect temporary downtime during deployment.
-- **Use Backup DB (Optional)**: If uninterrupted access is needed during deployment, consider pointing the staging/production instances to a backup database during the transition.
-- **Coordinate with Server Team**: For production updates, check in with the server team to ensure safe rollout and visibility.
+- **Downtime Risk**: Since schema changes require a rebuild, expect temporary downtime of the **admin interface** during deployment. There will be **no downtime** for the API.
+- **Coordinate with Server Team**: If there is any confusion about production updates, please check in with the server team to ensure safe rollout and visibility.
 
 ---
 
