@@ -21,7 +21,7 @@ DATABASE_CLIENT=sqlite
 DATABASE_FILENAME=.tmp/data.db
 JWT_SECRET=tobemodified
 ```
-`APP_KEYS`, `API_TOKEN_SALT` and `ADMIN_JWT_SECRET` are required in order to run the application locally. Can set to random strings.
+`APP_KEYS`, `API_TOKEN_SALT` and `ADMIN_JWT_SECRET` are required in order to run the application locally, and can set to random strings.
 
 ### `build`
 
