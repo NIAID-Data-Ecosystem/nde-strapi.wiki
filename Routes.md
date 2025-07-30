@@ -21,7 +21,7 @@ Refer to [this table for health check endpoints for each environment](https://gi
 For a full list of api routes, see [content-types](Content-Types-(Schema)).
 
 ### Permissions
-Strapi automatically provides an API to query your data but must be enabled by navigating to Settings > Roles > Public (for public routes) and Settings > Roles > Authenticated (for routes that require authentication) that you wish to enable.
+Strapi automatically provides an API to query your data but must be enabled by navigating to `Settings` > `Roles` > `Public` (for public routes) and `Settings` > `Roles` > `Authenticated` (for routes that require authentication) that you wish to enable.
 
 ![Example of permissions list](https://github.com/NIAID-Data-Ecosystem/nde-strapi/assets/25373313/ba4328b9-87be-4500-aa17-a011dd10f74f)
 
