@@ -10,7 +10,7 @@ Use the following routes to monitor system health:
 
 ## Common issues:
 ### Missing content:
-Verify entry is published and not filtered by [permissions](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/api-routes)
+Verify entry is published and not filtered by [permissions](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/routes#permissions)
 
 ### Build error:
 Run 
