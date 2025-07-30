@@ -13,7 +13,10 @@ Use the following routes to monitor system health:
 
 ## Common issues:
 ### Missing content:
-Verify entry is in a [viewable publication state](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/Workflow%3A-Creating-content#publication-states) and not filtered by [permissions](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/Environments-and-Permissions#permissions)
+Verify entry is in a [viewable publication state](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/Workflow%3A-Creating-content#publication-states) and not filtered by [permissions.](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/Environments-and-Permissions#permissions)
+
+### API Endpoint error:
+Verify that the queried endpoint contains the correct publication state (e.g. `status=draft` or `status=published`).
 
 ### Build error:
 Run 
