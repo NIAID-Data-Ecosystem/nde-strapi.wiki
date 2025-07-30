@@ -1,6 +1,34 @@
 
 This section outlines the content types and their relationships used in the NIAID Data Ecosystem portal.
 
+<details>
+<summary><strong>📑 Table of Contents</strong></summary>
+
+### 1. [Collection Types](#collection-types)
+- [Category](#category)  
+- [Disease](#disease)  
+- [Doc](#doc)  
+- [Event](#event)  
+- [Features](#features)  
+- [Link Category](#link-category)  
+- [News](#news)  
+- [Notice](#notice)  
+
+### 2. [Single Types](#single-types)
+- [About Page](#about-page)  
+- [Disclaimer Page](#disclaimer-page)  
+- [Integration Page](#integration-page)  
+
+### 3. [Shared Components](#shared-components)
+- [Component: Link Item](#component-link-item)
+- [Component: SEO](#component-seo)
+
+### 4. [Relevant Strapi Documentation](#-relevant-strapi-documentation)
+
+
+</details>
+
+
 
 ## Collection Types
 Collection types are content-types managing several entries. For each available collection type, multiple entries can be created.
@@ -103,16 +131,17 @@ Purpose: Provides information about health conditions.
 
 #### Fields
 
-| Field              | Type                   | Required  | Description                                                                           |
-|--------------------|------------------------|-----------|---------------------------------------------------------------------------------------|
-| `title`            | `string`               | ✅        | Title of the feature.                                                               |
-| `subtitle`         | `string`               | ✅        | Secondary heading or summary shown below the title.                                 |
-| `abstract`         | `string`               | ✅        | Short content to display as a preview in cards.                                     |
-| `slug`             | `UID`                  | ✅        | Auto-generated URL path where the feature long content is accessible.               |
-| `content`          | `rich text`            | ✅        | Main content body, supporting Markdown formatting.                                  |
-| `thumbnail`        | `media`                | ✅        | Uploads and links to one media asset (e.g., JPG, PNG, SVG) to be used as thumbnail. |
-| `banner`           | `media`                | ❌        | Image to display on feature page (optional)                                         |
-| `categories`       | Relation to `Category` | ❌        | One or more categories the event is associated with.                                |
+| Field        | Type                   | Required  | Description                                                                           |
+|--------------|------------------------|-----------|---------------------------------------------------------------------------------------|
+| `title`      | `string`               | ✅        | Title of the feature.                                                               |
+| `subtitle`   | `string`               | ✅        | Secondary heading or summary shown below the title.                                 |
+| `abstract`   | `string`               | ✅        | Short content to display as a preview in cards.                                     |
+| `slug`       | `UID`                  | ✅        | Auto-generated URL path where the feature long content is accessible.               |
+| `content`    | `rich text`            | ✅        | Main content body, supporting Markdown formatting.                                  |
+| `thumbnail`  | `media`                | ✅        | Uploads and links to one media asset (e.g., JPG, PNG, SVG) to be used as thumbnail. |
+| `banner`     | `media`                | ❌        | Image to display on feature page (optional)                                         |
+| `categories` | Relation to `Category` | ❌        | One or more categories the event is associated with.                                |
+| `metaFields` | Component - `SEO`      | ❌        | Used to define optional meta information for the page.                              |
 
 ---
 
@@ -313,6 +342,17 @@ Purpose: A reusable component with properties often used in tandem with link URL
 | `isExternal`  | `boolean`                                     | ✅       | Whether the link points to an external page.                     |
 | `image`       | `media`                                       | ❌       | Accompanying image or logo.                                      |
 | `categories`  | Component (repeatable) - `Link-category`      | ❌       | Associated [Link Category](#link-category) group with this URL.  |
+
+---
+
+#### Component: `SEO`
+Purpose: This component is used to define meta information for a page, including the title, description, and keyword tags.
+
+| Field          | Type                         | Required  | Description                                                                     |
+|----------------|------------------------------|-----------|---------------------------------------------------------------------------------|
+| `title`        | `string`                     | ✅        | The page’s meta title. Suggested length: 50–60 characters.                     |
+| `description`  | `string`                     | ✅        | A brief summary of the page’s content. Suggested length: 150–160 characters.   |
+| `keywords`     | `string`                     | ✅        | Comma‑separated list of relevant keywords. Suggested length: 5–10 keywords.    |
 
 ---
 
