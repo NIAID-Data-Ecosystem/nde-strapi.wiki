@@ -1,5 +1,14 @@
 ## Common issues:
 
+### 🟢 Health Check Endpoints
+Use the following routes to monitor system health:
+| ENV          | URL                                                    |
+|--------------|--------------------------------------------------------|
+| Development: | https://nde-dev.biothings.io/strapi/api/health         |
+| Staging:     | https://data-staging.niaid.nih.gov/strapi/api/health   |
+| Production:  | https://data.niaid.nih.gov/strapi/api/health           |
+
+
 ### Missing content:
 Verify entry is published and not filtered by [permissions](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/api-routes)
 
