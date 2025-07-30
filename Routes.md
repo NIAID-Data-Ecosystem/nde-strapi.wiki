@@ -8,10 +8,13 @@ The following table lists the URLs for accessing the Strapi Admin Panel and the 
 | Staging     | [strapi.nde.biothings.io](https://strapi.nde.biothings.io/admin)          | [data-staging.niaid.nih.gov/strapi/api](https://data-staging.niaid.nih.gov/strapi/api)  |
 | Development | [strapi.nde-dev.biothings.io](https://strapi.nde-dev.biothings.io/admin)  | [nde-dev.biothings.io/strapi/api](https://nde-dev.biothings.io/strapi/api)              |
 
-
-
-**The staging and production environments share a strapi application and database**.
+📝 **The staging and production environments share a strapi application and database**.
 [Additional configuration information for the NIAID Data Ecosystem can be found here](https://github.com/NIAID-Data-Ecosystem/nde-portal/wiki/Configuring-your-environment).
+
+### 📈 Check system health:
+
+Refer to [this table for health check endpoints for each environment](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/Troubleshooting-and-Maintenance#-health-check-endpoints).
+
 
 ## API Routes
 
