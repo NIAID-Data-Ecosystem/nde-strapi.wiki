@@ -66,8 +66,10 @@ Additional information about [dynamic routing in Next.js can be found here](http
 
 ### Steps to re-build:
 1. Navigate to the [GitHub Actions tab in the NIAID Data Ecosystem Portal repository](https://github.com/NIAID-Data-Ecosystem/nde-portal/actions). Find the most recent deployment for the **branch where you want the routes to be built**. Example below uses the `production` branch.
+
 ![image](https://github.com/NIAID-Data-Ecosystem/nde-portal/assets/25373313/b19d0883-2493-4024-98e6-34d72e83cb08)
 
 2. Click on re-run all jobs.
+
 ![image](https://github.com/NIAID-Data-Ecosystem/nde-portal/assets/25373313/41ec211b-1a13-4e5d-99f7-1934bc8e2cff)
 
