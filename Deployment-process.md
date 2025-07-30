@@ -17,7 +17,7 @@ The Strapi instance is deployed automatically to AWS using GitHub Actions.
 - These changes can be made at any time via the Strapi admin and will appear immediately with **no downtime**. (See [Deploying Content to the Portal](#deploying-content-to-the-portal))
 
 ---
-## Deployment Process - Strapi
+## Deployment Process -- Strapi
 
 - **Modifying content types** (e.g., adding a field, renaming a model property, creating a new schema type) **requires a rebuild** of the backend.
 - This causes **temporary downtime** (typically a few minutes) of the **admin interface** as the server rebuilds and redeploys.
@@ -44,7 +44,7 @@ The Strapi instance is deployed automatically to AWS using GitHub Actions.
 
 ---
 
-## Deploying content to the portal
+## Deployment Process -- Portal
 
 For most content managed in Strapi, updates made through the CMS are reflected automatically in the portal **without requiring code changes** or manual re-deployment.
 
@@ -54,15 +54,13 @@ For most content managed in Strapi, updates made through the CMS are reflected a
 ### 🔄 When a Portal Rebuild is Required
 
 #### New Routes
-If your content update involves the creation of a **new route** in the NIAID Data Ecosystem Portal - such as adding a new dynamic page (ex: documentation page `docs/new-route`) - you will need to **trigger a portal rebuild** to generate the new route.
+If your content update adds a **new page or route** in the NIAID Data Ecosystem Portal - such as creating a new dynamic page (e.g.`docs/new-route`) - you must **trigger a portal rebuild** to generate the new route.
 
-##### Example
-
-If you add a documentation page titled **"Help"** with the slug `/docs/help`, you must initiate a rebuild of the portal. This ensures that the route is statically generated and becomes accessible on the live site.
+**Example**: Adding a documentation page titled **"Help"** with the slug `/docs/help`, requires initiating a portal rebuild. This process ensures that the route is statically generated and becomes accessible on the live site.
 
 > ✅ **No code changes are needed** - just the rebuild.
 
-Additional information about [dynamic routing in Next.js can be found here](https://github.com/NIAID-Data-Ecosystem/nde-portal/wiki/Strapi-Content#dynamic-routes).
+Additional information about [dynamic routing in Next.js can be found here](https://nextjs.org/docs/pages/building-your-application/routing/dynamic-routes).
 
 ### Steps to re-build:
 1. Navigate to the [GitHub Actions tab in the NIAID Data Ecosystem Portal repository](https://github.com/NIAID-Data-Ecosystem/nde-portal/actions). Find the most recent deployment for the **branch where you want the routes to be built**. Example below uses the `production` branch.
