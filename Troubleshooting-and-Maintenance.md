@@ -13,7 +13,7 @@ Use the following routes to monitor system health:
 
 ## Common issues:
 ### Missing content:
-Verify entry is published (for prod) and not filtered by [permissions](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/routes#permissions)
+Verify entry is in a [viewable publication state](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/Workflow%3A-Creating-content#publication-states) and not filtered by [permissions](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/Environments-and-Permissions#permissions)
 
 ### Build error:
 Run 
