@@ -1,4 +1,4 @@
-## Common issues:
+
 
 ### 🟢 Health Check Endpoints
 Use the following routes to monitor system health:
@@ -8,7 +8,7 @@ Use the following routes to monitor system health:
 | Staging:     | https://data-staging.niaid.nih.gov/strapi/api/health   |
 | Production:  | https://data.niaid.nih.gov/strapi/api/health           |
 
-
+## Common issues:
 ### Missing content:
 Verify entry is published and not filtered by [permissions](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/api-routes)
 
