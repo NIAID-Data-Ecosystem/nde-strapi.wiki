@@ -11,25 +11,28 @@ The Strapi instance is deployed automatically to AWS using GitHub Actions.
 
 
 
-## Deploying content updated within the Strapi CMS
+## Updating content within the Strapi CMS
 
-- **Adding or editing content entries** (e.g., updating a description, adding a new item) **does not trigger a rebuild**.
+- **Adding or editing content entries** (e.g., updating a description, adding a new item) **does not require a rebuild of the Strapi server**.
 - These changes can be made at any time via the Strapi admin and will appear immediately with **no downtime**. (See [Deploying Content to the Portal](#deploying-content-to-the-portal))
 
 ---
-## Deployment Process
+## Deployment Process - Strapi
 
-- **Modifying content types** (e.g., adding a field, renaming a model property) **does trigger a rebuild** of the backend.
-- This causes **temporary downtime** (typically a few minutes) of the admin interface as the server rebuilds and redeploys.
-**Note that the API will continue to work without interruption.**
+- **Modifying content types** (e.g., adding a field, renaming a model property, creating a new schema type) **requires a rebuild** of the backend.
+- This causes **temporary downtime** (typically a few minutes) of the **admin interface** as the server rebuilds and redeploys.
+
+**📝Note that the API will continue to work without interruption.** Therefore, all portal instances will be unaffected by this type of deployment.
 
 ### Development Environment
 - Push your changes to the `dev` branch.
 - This automatically triggers a GitHub Action that updates the `dev` Strapi instance.
+- The admin interface will have a few minutes of downtime, then the changes should appear.
 
 ### Staging & Production Environments
 - Push your changes to the `main` branch.
 - This triggers the GitHub Action to rebuild and deploy to both `staging` and `production`.
+- The admin interface will have a few minutes of downtime, then the changes should appear.
 
 ---
 
@@ -37,21 +40,23 @@ The Strapi instance is deployed automatically to AWS using GitHub Actions.
 
 - **Downtime Risk**: Since schema changes require a rebuild, expect temporary downtime of the **admin interface** during deployment. There will be **no downtime** for the API.
 - **Coordinate with Server Team**: If there is any confusion about production updates, please check in with the server team to ensure safe rollout and visibility.
-- **API routes and permissions** : When adding new API routes or users, you will need to apply the necessary permissions in the admin panel for them to be publicly available. [See information about API Routes](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/routes#api-routes). 
+- **API routes and permissions** : When adding new API routes or users, you will need to apply the necessary permissions in the admin panel for them to be publicly available. This needs to be done in each admin interface, since they do not share a database. [See information about API Routes Permissions](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/routes#permissions). 
 
 ---
 
 ## Deploying content to the portal
 
-For most content managed in Strapi, updates made through the CMS are reflected automatically in the portal **without requiring code changes** or manual deployment.
+For most content managed in Strapi, updates made through the CMS are reflected automatically in the portal **without requiring code changes** or manual re-deployment.
 
 
 ---
 
 ### 🔄 When a Portal Rebuild is Required
+
+#### New Routes
 If your content update involves the creation of a **new route** in the NIAID Data Ecosystem Portal - such as adding a new dynamic page (ex: documentation page `docs/new-route`) - you will need to **trigger a portal rebuild** to generate the new route.
 
-#### Example
+##### Example
 
 If you add a documentation page titled **"Help"** with the slug `/docs/help`, you must initiate a rebuild of the portal. This ensures that the route is statically generated and becomes accessible on the live site.
 
