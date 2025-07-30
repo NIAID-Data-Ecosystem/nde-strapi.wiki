@@ -8,7 +8,9 @@ The following table lists the URLs for accessing the Strapi Admin Panel and the 
 | Staging     | [strapi.nde.biothings.io](https://strapi.nde.biothings.io/admin)          | [data-staging.niaid.nih.gov/strapi/api](https://data-staging.niaid.nih.gov/strapi/api)  | `main`
 | Development | [strapi.nde-dev.biothings.io](https://strapi.nde-dev.biothings.io/admin)  | [nde-dev.biothings.io/strapi/api](https://nde-dev.biothings.io/strapi/api)              | `dev`
 
-📝 **The staging and production environments share a strapi application and database**.
+📝 ** The staging and production environments of the NIAID Data Ecosystem share the same Strapi application and database, both managed by the main branch.**. 
+As a result, any changes merged into main will affect both the staging and production environments of the portal.
+
 [Additional configuration information for the NIAID Data Ecosystem can be found here](https://github.com/NIAID-Data-Ecosystem/nde-portal/wiki/Configuring-your-environment).
 
 📈 **Check system health:**
@@ -18,7 +20,7 @@ Refer to [this table for health check endpoints for each environment](https://gi
 
 ## API Routes
 
-For a full list of api routes, see [content-types](Content-Types-(Schema)).
+For a full list of API routes, see [content-types](Content-Types-(Schema)).
 
 ### Permissions
 Strapi automatically provides an API to query your data but must be enabled by navigating to `Settings` > `Roles` > `Public` (for public routes) and `Settings` > `Roles` > `Authenticated` (for routes that require authentication) that you wish to enable.
