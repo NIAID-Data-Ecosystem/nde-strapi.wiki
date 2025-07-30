@@ -1,4 +1,4 @@
-Roles can be managed in Settings > Roles and Permissions.
+Roles can be managed in `Settings` > `Roles and Permissions`.
 
 | Role          | Permissions                                                               |
 |---------------|---------------------------------------------------------------------------|
