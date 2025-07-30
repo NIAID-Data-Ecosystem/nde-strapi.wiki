@@ -11,7 +11,7 @@ The following table lists the URLs for accessing the Strapi Admin Panel and the 
 📝 **The staging and production environments share a strapi application and database**.
 [Additional configuration information for the NIAID Data Ecosystem can be found here](https://github.com/NIAID-Data-Ecosystem/nde-portal/wiki/Configuring-your-environment).
 
-### 📈 Check system health:
+📈 **Check system health:**
 
 Refer to [this table for health check endpoints for each environment](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/Troubleshooting-and-Maintenance#-health-check-endpoints).
 
