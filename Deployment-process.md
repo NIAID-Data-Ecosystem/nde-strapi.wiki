@@ -65,7 +65,7 @@ If you add a documentation page titled **"Help"** with the slug `/docs/help`, yo
 Additional information about [dynamic routing in Next.js can be found here](https://github.com/NIAID-Data-Ecosystem/nde-portal/wiki/Strapi-Content#dynamic-routes).
 
 ### Steps to re-build:
-1. Navigate to the NIAID Data Ecosystem Portal [Github Actions](https://github.com/NIAID-Data-Ecosystem/nde-portal/actions) tab. Find the last deployment on the **desired branch**. Example below uses the `production` branch.
+1. Navigate to the [GitHub Actions tab in the NIAID Data Ecosystem Portal repository](https://github.com/NIAID-Data-Ecosystem/nde-portal/actions). Find the most recent deployment for the **branch where you want the routes to be built**. Example below uses the `production` branch.
 ![image](https://github.com/NIAID-Data-Ecosystem/nde-portal/assets/25373313/b19d0883-2493-4024-98e6-34d72e83cb08)
 
 2. Click on re-run all jobs.
