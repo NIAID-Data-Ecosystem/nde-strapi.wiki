@@ -8,6 +8,9 @@ Use the following routes to monitor system health:
 | Staging:     | https://data-staging.niaid.nih.gov/strapi/api/health   |
 | Production:  | https://data.niaid.nih.gov/strapi/api/health           |
 
+> **📝 Note:** The backend team has set up Slack alerts that trigger based on these health check URLs.
+
+
 ## Common issues:
 ### Missing content:
 Verify entry is published (for prod) and not filtered by [permissions](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/routes#permissions)
