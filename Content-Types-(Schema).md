@@ -1,7 +1,7 @@
 
 This section outlines the content types and their relationships used in the NIAID Data Ecosystem portal.
 
-<details>
+<details open>
 <summary><strong>📑 Table of Contents</strong></summary>
 
 ### 1. [Collection Types](#collection-types)
