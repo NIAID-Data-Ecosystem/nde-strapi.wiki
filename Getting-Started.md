@@ -23,6 +23,8 @@ JWT_SECRET=tobemodified
 ```
 `APP_KEYS`, `API_TOKEN_SALT` and `ADMIN_JWT_SECRET` are required in order to run the application locally, and can set to random strings.
 
+See [.env.example](https://github.com/NIAID-Data-Ecosystem/nde-strapi/blob/main/.env.example)
+
 ### `build`
 
 Build your admin panel. [Learn more](https://docs.strapi.io/developer-docs/latest/developer-resources/cli/CLI.html#strapi-build)
