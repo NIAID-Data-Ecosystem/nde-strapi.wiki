@@ -329,6 +329,7 @@ Single types are content-types with only one entry.
 ---
 
 ### Shared Components
+Reusable components that are shared across multiple schemas and content types.
 
 ---
 
