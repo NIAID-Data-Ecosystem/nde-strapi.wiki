@@ -44,7 +44,7 @@ There are two main ways to update content schema:
   npm run develop
   ```
 - Open your browser and navigate to `http://localhost:1337/admin`.
-- Go to Setting > User & Permissions Plugin > Roles from the left sidebar.
+- Go to `Settings` > `Roles - (under Users & Permissions Plugin)` > `Public` from the left sidebar.
 - Toggle the desired permissions and save to apply changes.
 - 📝 This will also need to be done when deployed to the `dev` and `production` instances
 
