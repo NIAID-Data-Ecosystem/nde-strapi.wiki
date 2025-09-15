@@ -67,7 +67,7 @@ Additional information about [dynamic routing in Next.js can be found here](http
 
 ![image](https://github.com/NIAID-Data-Ecosystem/nde-portal/assets/25373313/b19d0883-2493-4024-98e6-34d72e83cb08)
 
-2. Click on re-run all jobs.
+2. Click on re-run all jobs. Note: The 're-run' option becomes unavailable after 30 days.
 
 ![image](https://github.com/NIAID-Data-Ecosystem/nde-portal/assets/25373313/41ec211b-1a13-4e5d-99f7-1934bc8e2cff)
 
