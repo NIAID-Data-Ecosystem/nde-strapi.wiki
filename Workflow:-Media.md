@@ -7,8 +7,8 @@ and videos are sized on the portal, and how to give one a different shape.
 
 You don't need to do anything for most images and videos.
 
-- **Videos** fill the width of the page in a widescreen frame. That's the shape
-  of a TV or YouTube video (16:9).
+- Videos are shown in a widescreen frame (16:9, the shape of a TV or YouTube video), all at the same width.
+
 - **Images** keep their own shape. They are never cropped or stretched.
 
 When a file's shape doesn't match its frame, the whole picture still shows.
@@ -85,11 +85,8 @@ text that isn't a shape word is shown as hover text.
 
 ## Tips for screen recordings
 
-- **Record at 1920 × 1080.** That's exactly the widescreen shape, so the video
-  fills its frame with no grey bands.
-- **Avoid small recordings.** Recordings narrower than about 900 pixels are
-  enlarged to fill the frame and can look blurry. Record at full size, or add
-  `"auto"` to show the video at its own, smaller size.
+- Record at least 768 pixels wide. Smaller recordings are enlarged to match the others and can look slightly soft. 
+- Record at 1920 × 1080 for the sharpest result. To show a video at its own size instead, add "auto".
 
 ## Describe every image and video
 
