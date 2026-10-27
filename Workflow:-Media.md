@@ -7,7 +7,7 @@ and videos are sized on the portal, and how to give one a different shape.
 
 You don't need to do anything for most images and videos.
 
-- Videos are shown in a widescreen frame (16:9, the shape of a TV or YouTube video), all at the same width.
+- **Videos** are shown in a widescreen frame (16:9, the shape of a TV or YouTube video), all at the same width.
 
 - **Images** keep their own shape. They are never cropped or stretched.
 
