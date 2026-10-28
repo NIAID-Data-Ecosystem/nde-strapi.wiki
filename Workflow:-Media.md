@@ -1,7 +1,8 @@
 # Changing the shape of images and videos
 
 This guide is for anyone writing page content in Strapi. It covers how images
-and videos are sized on the portal, and how to give one a different shape.
+and videos are sized on the portal, how to give one a different shape, and how
+to make it fill that shape.
 
 ## What happens automatically
 
@@ -12,7 +13,7 @@ You don't need to do anything for most images and videos.
 - **Images** keep their own shape. They are never cropped or stretched.
 
 When a file's shape doesn't match its frame, the whole picture still shows.
-Light grey bands fill the leftover space, and nothing is cut off.
+Empty bands fill the leftover space, and nothing is cut off.
 
 ## Giving an image or video a different shape
 
@@ -55,9 +56,35 @@ For an exact shape, type width and height with a colon between them, for example
 
 Capital letters don't matter: `"Square"` works the same as `"square"`.
 
+## Filling the frame
+
+Normally the whole picture shows, with bands around it when it's a different
+shape from its frame. To change that, add one of the fit words below inside the
+same quotes as the shape, with a space between them:
+
+```
+![Screenshot of the filters panel](/uploads/filters.png "square cover")
+[Video showing how to use filters](/uploads/filters.webm "cover")
+```
+
+The order doesn't matter: `"cover square"` works the same as `"square cover"`.
+
+| Type this      | What it does                                                                    |
+| -------------- | ------------------------------------------------------------------------------- |
+| `"contain"`    | Shows the whole picture, with bands in any leftover space. This is the default. |
+| `"cover"`      | Fills the frame with no bands, trimming whatever goes past the edges.           |
+| `"fill"`       | Fills the frame by stretching the picture. Text and faces can look distorted.   |
+| `"none"`       | Shows the picture at its own size. Anything outside the frame is cut off.       |
+| `"scale-down"` | Like `"contain"`, but never makes the picture bigger than its own size.         |
+
+**Images need a shape word too.** Without one, an image's frame is exactly its
+own shape, so there is nothing to fill. Type `"square cover"`, not just
+`"cover"`. Videos already have a widescreen frame, so `"cover"` on its own works
+for them.
+
 ## Going back to the default
 
-Delete the space and the quoted word, so the line ends with `)` again.
+Delete the space and the quoted words, so the line ends with `)` again.
 
 ## Common mistakes
 
@@ -69,8 +96,13 @@ directly in Strapi.
 **The image shows as a broken picture.** You've probably left out the space
 before the opening quote. Type it as `.png "square")`, not `.png"square")`.
 
-**The shape didn't change.** Use one shape word only. Anything else, such as
-`"square crop"` or `"big"`, is shown as hover text and the shape stays the same.
+**The shape didn't change.** Use one shape word and, if you like, one fit word.
+Anything else, such as `"square crop"` or `"big"`, is shown as hover text and
+nothing changes. To crop, use `"cover"`.
+
+**The fit word didn't change anything.** On an image, add a shape word too, such
+as `"square cover"`. A fit word also does nothing with `"auto"`, or when the
+file is already the same shape as its frame.
 
 **A video added with a `<video>` tag doesn't play, or is the wrong size.** These
 steps don't apply to `<video>` tags, and they often can't find the file. Don't
@@ -81,12 +113,16 @@ so it looks like one of the lines above.
 
 If you want text to appear when someone hovers over an image, put it in quotes
 the same way: `![Screenshot](/uploads/filters.png "The filters panel")`. Any
-text that isn't a shape word is shown as hover text.
+text other than the shape and fit words above is shown as hover text.
+
+Hover text can't be combined with a shape or fit word in the same quotes. Choose
+one or the other.
 
 ## Tips for screen recordings
 
-- Record at least 768 pixels wide. Smaller recordings are enlarged to match the others and can look slightly soft. 
-- Record at 1920 × 1080 for the sharpest result. To show a video at its own size instead, add "auto".
+- Record at least 768 pixels wide. Smaller recordings are enlarged to match the others and can look slightly soft.
+- Record at 1920 × 1080 for the sharpest result. To show a video at its own size instead, add `"auto"`.
+- If a recording is almost widescreen but shows thin bands, add `"cover"` to trim them away.
 
 ## Describe every image and video
 
