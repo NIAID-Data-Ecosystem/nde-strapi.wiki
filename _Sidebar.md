@@ -5,7 +5,7 @@
 - [Environments & Permissions](environments-and-permissions)
 - [Workflow: Creating content](Workflow%3A-Creating-content)
 - [Workflow: Creating Content Types (Schema)](Workflow%3A-Creating-Content-Types-%28Schema%29)
-- [Workflow: Media](Workflow:-Media)
+- [Workflow: Media](Workflow%3A-Media)
 - [Deployment Process](Deployment-process)
 - [Server Configuration](Server-Configuration)
 - [Troubleshooting and Maintenance](Troubleshooting-and-Maintenance)
