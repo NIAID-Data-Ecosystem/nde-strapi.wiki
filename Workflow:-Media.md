@@ -4,6 +4,24 @@ This guide is for anyone writing page content in Strapi. It covers how images
 and videos are sized on the portal, how to give one a different shape, and how
 to make it fill that shape.
 
+## Linking images and videos
+
+Always use relative links for images and videos uploaded to Strapi. This ensures your media works correctly across different versions of the portal, including development, staging, and production.
+
+A relative link starts with `/uploads/` instead of a full website address. The portal will use the appropriate domain automatically.
+
+**Correct — relative link:**
+
+`![Screenshot of the filters panel](/uploads/filters.png)`
+
+`[Video showing how to use filters](/uploads/filters.webm)`
+
+**Incorrect — absolute link:**
+
+`![Screenshot of the filters panel](https://example.com/uploads/filters.png)`
+
+
+
 ## What happens automatically
 
 You don't need to do anything for most images and videos.
